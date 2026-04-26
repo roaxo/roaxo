@@ -1,16 +1,32 @@
 ## Hi there 👋
 
 <!--
-**roaxo/roaxo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 Hi, I'm Ro
 
-Here are some ideas to get you started:
+Mobile developer specializing in Flutter, with a full-stack approach 
+to building production-ready applications — from pixel-perfect UI 
+to backend integration and architecture design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+🔧 Tech Stack
+- Mobile: Flutter, Dart
+- State Management: GetX, (and growing)
+- Backend/APIs: REST APIs, .NET, Supabase, and more
+- Auth: JWT, OTP flows, social login
+- Maps & Location: flutter_map, OpenStreetMap
+- Architecture: Clean, feature-based, scalable
+
+🚀 Projects
+- SolarFusion — Role-based solar panel installation management app
+  with request tracking, map-based location picking, and a complete 
+  auth flow with OTP & JWT integration.
+
+- WanderGo — A Flutter tour guide app built from scratch with a 
+  focus on clean architecture and modular feature design.
+
+💡 What I'm About
+Building things that work well and scale cleanly. I care about 
+architecture, user experience, and writing code that's easy to 
+maintain and grow.
+
+📍 Kafer El-Sheikh, Egypt
 -->
