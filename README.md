@@ -1,32 +1,36 @@
-## Hi there 👋
+# Hi, I'm Roaa 👩‍💻
 
-<!--
-👋 Hi, I'm Ro
+Flutter developer with a full-stack mindset — building complete mobile apps
+from pixel-perfect UI to API integration and clean architecture.
 
-Mobile developer specializing in Flutter, with a full-stack approach 
-to building production-ready applications — from pixel-perfect UI 
-to backend integration and architecture design.
+---
 
-🔧 Tech Stack
-- Mobile: Flutter, Dart
-- State Management: GetX, (and growing)
-- Backend/APIs: REST APIs, .NET, Supabase, and more
-- Auth: JWT, OTP flows, social login
-- Maps & Location: flutter_map, OpenStreetMap
-- Architecture: Clean, feature-based, scalable
+### 🛠️ Tech Stack
 
-🚀 Projects
-- SolarFusion — Role-based solar panel installation management app
-  with request tracking, map-based location picking, and a complete 
-  auth flow with OTP & JWT integration.
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-- WanderGo — A Flutter tour guide app built from scratch with a 
-  focus on clean architecture and modular feature design.
+---
 
-💡 What I'm About
-Building things that work well and scale cleanly. I care about 
-architecture, user experience, and writing code that's easy to 
-maintain and grow.
+### 🚀 Currently Building
 
-📍 Kafer El-Sheikh, Egypt
--->
+- **SolarFusion** — Role-based solar panel installation management app (Flutter + .NET)
+- **WanderGo** — Flutter tour guide app with clean architecture & location features
+
+---
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=roaxo&show_icons=true&theme=tokyonight&hide_border=true" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=roaxo&layout=compact&theme=tokyonight&hide_border=true" height="150"/>
+</p>
+
+---
+
+
+### 📍 Kafr El_Sheikh, Egypt &nbsp;·&nbsp; she/her
