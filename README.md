@@ -1,4 +1,4 @@
-# Hi, I'm Roaa 👩‍💻
+# Hi, It's Ro 👩‍💻
 
 Flutter developer with a full-stack mindset — building complete mobile apps
 from pixel-perfect UI to API integration and clean architecture.
